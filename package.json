@@ -15,7 +15,7 @@
 		"@types/bun": "1.4.5",
 		"@types/diff": "8.0.0",
 		"@types/node": "26.6.12",
-		"knip": "6.56.0",
+		"knip": "6.56.2",
 		"typescript": "7.0.2"
 	},
 	"peerDependencies": {
