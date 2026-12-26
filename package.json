@@ -11,7 +11,7 @@
 		"knip": "bun"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@types/bun": "1.5.0",
 		"@types/diff": "8.0.0",
 		"@types/node": "26.6.12",
